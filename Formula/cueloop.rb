@@ -15,28 +15,28 @@
 class Cueloop < Formula
   desc "Terminal review surface for coding agents: annotate plans and diffs, send a message"
   homepage "https://cueloop.dev"
-  version "0.1.0-alpha.123"
+  version "0.1.0-alpha.124"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
       url "https://github.com/mmurakaru/cueloop/releases/download/cueloop@#{version}/cueloop-darwin-arm64"
-      sha256 "017fbeb0c826ff72bb9855a36df2ecacd063b2cadff51a94ccb596814c28056d"
+      sha256 "4a75bd3510aa2c21e1ea58ccd9b4d07dd9504cf7b3c9752b308c2a5330f02ec1"
     end
     on_intel do
       url "https://github.com/mmurakaru/cueloop/releases/download/cueloop@#{version}/cueloop-darwin-x64"
-      sha256 "555c86232c91cdaa028307e5dd0269b05947841ffc8acc9ecfc6cd31f903b5c7"
+      sha256 "9d5ca578bbf82fa03eafdd9c518c048d62400cfc3fa617a4f8718592347f9426"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/mmurakaru/cueloop/releases/download/cueloop@#{version}/cueloop-linux-arm64"
-      sha256 "b974a89bc586565eae975a53a41a46cfe44d07ab60fe4d088498ba9719e5d4b3"
+      sha256 "c6b70923e015542ff555486e7a3b756bd98b4b9b4213bb9bf863ff05271e9ab3"
     end
     on_intel do
       url "https://github.com/mmurakaru/cueloop/releases/download/cueloop@#{version}/cueloop-linux-x64"
-      sha256 "51a899513ed9d6a1cefdfd4bb2ceb1e66a2696bbca1f69ba74ee28b0f30cdc2a"
+      sha256 "3e4998476e00bb27a0cf61aa6a368ace4f309619263b12d252a6d837284d2b77"
     end
   end
 
